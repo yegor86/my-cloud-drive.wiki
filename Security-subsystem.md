@@ -6,7 +6,8 @@ Security subsystem should be built based on Unix-like systems.
 * _file permissions_          -> files table
 
 #####Representation of security information in Postgres  
-"public" schema should contains such tables:
-* users - The table contains username/password information
-* groups - The table contains group name
-* files_user_rights
+1. "public" schema should contains such tables:
+/* users - The table contains _username/password_ information
+/* groups - The table contains group name
+/* files_user_rights
+
