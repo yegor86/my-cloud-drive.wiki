@@ -1,5 +1,5 @@
 Security subsystem should be built based on Unix-like systems.
-#####The analogy between Linux system files and tables can be drawn as follows
+#####The analogy between Linux system files and tables can be illustrated as follows
 * _/etc/passwd_               -> users table
 * _/etc/groups_               -> group table
 * _/etc/groups | Group List_  -> files_user_rights
