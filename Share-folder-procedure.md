@@ -9,13 +9,16 @@ from
 where
     fur.user_id = :userId
 ```
-2. Select all users, which @user may share with
+2. Select all users, which @user may share files with
 ```bash
-select user_id 
+select u.user_name
 from "public".files_user_rights fur1
+     join "public".users u on u.user_id = fur1.user_id
 where fur1.group_id in (
   select fur2.group_id    
-  from "public".files_user_rights fur    
-  where fur.user_id = :userId
+  from "public".files_user_rights fur2    
+  where fur2.user_id = :userId
 )
 ```
+
+3. 
