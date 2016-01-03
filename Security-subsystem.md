@@ -15,9 +15,11 @@ Security subsystem should be built based on Unix-like systems.
   * files
   * etc
 
-#####Postres "mydrive" role
-1. "public" schema should be available only for "mydrive" postgres role.  
-2. "mydrive" role should include "Create DB" postgres attribute.
-3. "mydrive" is the only role, under which the backend performs DB operations
+#####Application "mydrive" role
+1. "mydrive" is granted to perform DB operations for "public" schema.  
+2. "mydrive" is granted to perform DB operations for user's schemas
+3. "mydrive" role should include "Create DB" postgres attribute.
+4. The application uses "mydrive" role to access user's schemas
  
-
+#####User role
+1. Every schema has its own role which is NOT granted to READ/WRITE other users' schemas
