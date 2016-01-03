@@ -4,6 +4,7 @@ h3. The analogy between Linux system files and tables can be drawn as follows
 * /etc/groups               -> group table
 * /etc/groups | Group List  -> files_user_rights
 * File permissions          -> files table
+
 1. "public" schema should contains such tables:
 * users - The table contains username/password information
 * groups - The table contains group name
