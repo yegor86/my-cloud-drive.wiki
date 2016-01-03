@@ -23,3 +23,5 @@ Security subsystem should be built based on Unix-like systems.
  
 #####User role
 1. Every schema has its own role which is NOT granted to READ/WRITE other users' schemas
+2. User role along with its DB user account is passed to the corresponding client for accessing his or her DB schema.
+3. User role has read only access to "public" schema
