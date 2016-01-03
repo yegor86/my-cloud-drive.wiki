@@ -9,6 +9,7 @@ from
 where
     fur.user_id = :userId
 ```
+
 2. Select all users, which @user may share files with
 ```bash
 select 
