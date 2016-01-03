@@ -13,6 +13,7 @@ Security subsystem should be built based on Unix-like systems.
 2. "user" schema should contain all other tables such as
   * files
   * etc
+
 #####Application "mydrive" role
 1. "mydrive" is granted to perform DB operations for "public" schema.  
 2. "mydrive" is granted to perform DB operations for user's schemas
